@@ -1,1 +1,1 @@
-![](/Users/mohammadalhaj/Downloads/VERKEFNI3.HEIC)
+![](https://github.com/moalhaj/Verksmidja/blob/main/VERKEFNI3.HEIC)
