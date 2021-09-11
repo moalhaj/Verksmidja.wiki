@@ -1,0 +1,1 @@
+![](/Users/mohammadalhaj/Downloads/VERKEFNI3.HEIC)
