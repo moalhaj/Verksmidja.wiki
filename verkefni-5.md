@@ -1,1 +1,46 @@
-# 5.1 Mótorar og hreyfingar.
+## 5.1 Mótorar og hreyfingar.
+
+1. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
+
+
+2. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
+
+## 5.2 Servo mótors
+
+1. Settu upp og keyrðu sweep kóðann á brauðbretti Sweep leiðbeiningar
+2. Settu upp og keyrðu Knob kóðann á brauðbretti Controlling Servo with a Potentiometer
+
+## 5.3 Rafþéttar (e. capasitors)
+
+1. Hver er munurinn á rafhlöðu og rafþétti?
+2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
+3. Afhverju er heppilegt að nota rafþéttir með mótor?
+
+## 5.4 Skrefamótorar (e. stepper motors)
+
+## 5.5
+
+1. Hvað er átt við með free current í rafmótorum?
+2. Hvað er átt við með stall current í rafmótorum?
+
+## 5.6
+
+* Á hvaða spennusviði vinnur hann?
+* Hver er hámarkssnúningshraði RPM (m.v. 6V)?
+* Hver er lausagangs straumur (free run current) við 6V?
+* Hver er hámarksstraumur (stall current) við 6V?
+* Hver er þvermál öxuls?
+
+## 5.9 
+
+1. Hve þungu lóði lyftir þetta talíukerfi?
+
+## 5.10
+
+1. Hvert er snúningsvægi út ef snúningsvægi mótors er 1Nm ?
+2. Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM ?
+
+## 5.11
+
+Útskýrðu hvað þetta línurit sýnir okkur
+
