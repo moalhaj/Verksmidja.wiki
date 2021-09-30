@@ -2,6 +2,7 @@
 
 1. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
 
+> Servó mótorar snúast ekki frjálslega eins og venjulegur DC mótor. ... Hins vegar, ólíkt DC mótorum, er lengd jákvæðrar púls sem ákvarðar stöðu servóásar, frekar en hraða.
 
 2. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
 
