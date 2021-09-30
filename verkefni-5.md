@@ -16,6 +16,9 @@
 ## 5.3 Rafþéttar (e. capasitors)
 
 1. Hver er munurinn á rafhlöðu og rafþétti?
+
+> rafhlaða Tæki sem getur breytt efnaorku í raforku. þétti Rafmagns íhlutur notaður til að geyma orku. Ólíkt rafhlöðum, sem geyma orku efnafræðilega, geyma þéttir orku líkamlega, í formi mjög eins og truflanir rafmagn.
+
 2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
 3. Afhverju er heppilegt að nota rafþéttir með mótor?
 
