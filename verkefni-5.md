@@ -55,6 +55,8 @@ Weight: 18 g
 Shaft Diameter: 2 mm
 ## 5.7
 
+> Torque er mælikvarði á hversu mikinn kraft sem verkar á hlut veldur því að hluturinn snýst. Hluturinn snýst um ás, sem við munum kalla snúningspunktinn, og mun merkja „O“.
+
 ## 5.8
 
 ## 5.9 
