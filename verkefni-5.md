@@ -25,6 +25,8 @@
 
 3. Afhverju er heppilegt að nota rafþéttir með mótor?
 
+> Tilgangur þéttisins er að búa til fjölfasa aflgjafa úr einfasa aflgjafa
+
 ## 5.4 Skrefamótorar (e. stepper motors)
 
 ## 5.5
