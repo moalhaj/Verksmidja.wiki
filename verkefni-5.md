@@ -32,7 +32,12 @@
 ## 5.5
 
 1. Hvað er átt við með free current í rafmótorum?
+
+> free current  er sá straumur sem dreginn er þegar mótorinn snýst frjálst á hámarkshraða, undir engu álagi 2 öðru en núningi og bakföllum í mótornum sjálfum.
+
 2. Hvað er átt við með stall current í rafmótorum?
+
+> Stall current er hámarksstraumur sem dreginn er1, þegar mótorinn beitir hámarks togi sínu, annaðhvort vegna þess að verið er að koma í veg fyrir að hann hreyfist að fullu eða vegna þess að hann getur ekki lengur hraðað miðað við álagið sem hann er undir.
 
 ## 5.6
 
