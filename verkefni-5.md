@@ -20,6 +20,9 @@
 > rafhlaða Tæki sem getur breytt efnaorku í raforku. þétti Rafmagns íhlutur notaður til að geyma orku. Ólíkt rafhlöðum, sem geyma orku efnafræðilega, geyma þéttir orku líkamlega, í formi mjög eins og truflanir rafmagn.
 
 2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
+
+> Aðalmunurinn á skautuðum og óskautuðum þétti er afkastageta, hversu mikla spennu það getur geymt. Annar munur er að óskautaðir þéttir geta keyrt á mun hærri tíðni.
+
 3. Afhverju er heppilegt að nota rafþéttir með mótor?
 
 ## 5.4 Skrefamótorar (e. stepper motors)
