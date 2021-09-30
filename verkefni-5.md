@@ -6,6 +6,8 @@
 
 2. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
 
+> Hægt er að stilla DC mótor til að snúa í hvora áttina sem er með því einfaldlega að snúa við pólun beittrar spennu. Breytingin á straumflæði breytir stefnu snúningskraftsins og veldur því að bol mótorsins byrjar að snúast í gagnstæða átt.
+
 ## 5.2 Servo mótors
 
 1. Settu upp og keyrðu sweep kóðann á brauðbretti Sweep leiðbeiningar
