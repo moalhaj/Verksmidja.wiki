@@ -42,10 +42,17 @@
 ## 5.6
 
 * Á hvaða spennusviði vinnur hann?
+> The Brushed DC Motor 6V, 11500rpm 
 * Hver er hámarkssnúningshraði RPM (m.v. 6V)?
+> 6 V free-run speed of 11,500 RPM
 * Hver er lausagangs straumur (free run current) við 6V?
+> Free-run current (6V): 70 mA
 * Hver er hámarksstraumur (stall current) við 6V?
+> Stall current (6V): 800 mA
 * Hver er þvermál öxuls?
+> Size: 25 x 15 x 20 mm
+Weight: 18 g
+Shaft Diameter: 2 mm
 
 ## 5.9 
 
