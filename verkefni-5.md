@@ -66,6 +66,7 @@ Shaft Diameter: 2 mm
 ## 5.10
 
 1. Hvert er snúningsvægi út ef snúningsvægi mótors er 1Nm ?
+> 1 Nm jafngildir 0,738 lb/ft
 2. Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM ?
 
 ## 5.11
