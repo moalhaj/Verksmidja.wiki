@@ -61,11 +61,13 @@ Shaft Diameter: 2 mm
 
 Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
 
-> 0,5m x 0,1kg =0,01kg , 0,1 x 0,5 = 
+> 0,5m x 0,1kg =0,01kg , 0,1 x 0,5 = 0.05
 
 ## 5.9 
 
 1. Hve þungu lóði lyftir þetta talíukerfi?
+
+> 40 kg
 
 ## 5.10
 
@@ -77,4 +79,6 @@ Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á
 ## 5.11
 
 Útskýrðu hvað þetta línurit sýnir okkur
+
+> Meira togiálag þýðir meiri straumdráttur en straumur og snúningshraði er öfugur. Því hraðar sem mótorinn snýst, því minni straumur dregur hann.
 
