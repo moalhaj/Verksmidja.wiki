@@ -61,6 +61,7 @@ Shaft Diameter: 2 mm
 
 Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
 
+> 0,5m x 0,1kg =0,01kg , 0,1 x 0,5 = 
 
 ## 5.9 
 
