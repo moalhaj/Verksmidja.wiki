@@ -3,5 +3,4 @@ Welcome to the Verksmiðja- wiki!
 
 ![](https://github.com/moalhaj/Verksmidja/blob/main/Screenshot%202021-10-08%20at%2009.23.04.png)
 
-
-          ![](https://github.com/moalhaj/Verksmidja/blob/main/IMG_3322-2.jpg)
+![](https://github.com/moalhaj/Verksmidja/blob/main/IMG_3322-2.jpg)
