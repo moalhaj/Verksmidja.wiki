@@ -1,1 +1,1 @@
-.
+Ég setti mótorinn á trébitinn og gat síðan falsinn á honum og setti hann upp. Ég setti líka kóðann í Arduino og lóða græna og rauðu ljósin með vír og lét þau virka með einum svörtum og tveimur rauðum vírum,Og þá unnum við saman og lögðum áherslu á hreyfingu hreyfilsins
