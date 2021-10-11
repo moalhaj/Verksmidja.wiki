@@ -2,4 +2,3 @@
 
 https://github.com/moalhaj/Verksmidja/blob/main/Verkefni4.mp4
 
-[mindband](https://github.com/moalhaj/Verksmidja/blob/main/Verkefni4.mp4)
